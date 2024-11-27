@@ -1,2 +1,2 @@
-Information
-[Test](Information-Bloons-Card-Storm)
+# Information
+[Bloons Card Storm](Bloons-Card-Storm)
